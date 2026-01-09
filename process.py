@@ -20,7 +20,7 @@ t = threading.Thread(target=crono, args=(stop_event,))
 df = dd.read_json(
     "./datos_500mb.jsonl",
     lines=True,
-    blocksize="48MB"    # 24, 32, 48, 64 funcionan
+    blocksize="24MB"    # 24, 32, 48, 64 funcionan
 )
 
 print("Número de particiones:", df.npartitions)
